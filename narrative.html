@@ -168,7 +168,7 @@ a.pillbtn:hover{background:var(--cobalt-ink)}
 .toc{padding-top:56px;padding-bottom:8px;text-align:center;scroll-margin-top:24px}
 .toc .eyebrow{display:block;margin-bottom:10px}
 .toc h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,5vw,56px);line-height:1;margin:0 0 30px}
-.toc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;text-align:left}
+.toc-grid{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:18px;text-align:left}
 .toc-col{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:22px 24px}
 .toc-col a.sec{display:block;font-family:var(--serif);font-size:28px;line-height:1.1;color:var(--ink);text-decoration:none;margin-bottom:12px}
 .toc-col a.sec span{color:var(--cobalt)}
@@ -246,20 +246,20 @@ a.pillbtn:hover{background:var(--cobalt-ink)}
 <div id="top"></div>
 
 <header class="wrap hero">
-  <div class="eyebrow">Eryn Ammons · Selected work for New_ Public</div>
+  <div class="eyebrow">Eryn Ammons · Selected work</div>
   <h1><span class="l">Strategic Communications</span><span class="l"><em>&amp;</em> People Programs</span></h1>
   <p class="lede">I build the spaces where people connect, the programs that help them grow, and the stories that bring others in. Eleven case studies from nine years across nonprofit, venture, publishing, and D2C startups.</p>
   <div class="contact"><a href="mailto:erynammons@pm.me">erynammons@pm.me</a><span>·</span><a href="https://www.linkedin.com/in/eryn-ammons" target="_blank" rel="noopener">LinkedIn</a><span>·</span>Living in New York, working globally</div>
 
   <div class="routes">
     <a class="route" href="#communications">
-      <small>Head of Strategic Communications</small>
-      <strong>Start with Strategic Communications and Narrative</strong>
+      <small>Communications & Narrative</small>
+      <strong>Narratives That Move People</strong>
       <span>Funder communications, AI change campaigns, narrative strategy, audience growth. <span class="arrow">Cases 01 to 08 →</span></span>
     </a>
     <a class="route" href="#programs">
-      <small>EIR Program Lead</small>
-      <strong>Start with People Programs</strong>
+      <small>People Programs</small>
+      <strong>Programs That Help People Grow</strong>
       <span>Cohort programs built end to end, from selection and contracts to mentors and outcomes. <span class="arrow">Cases 09 to 11 →</span></span>
     </a>
   </div>
@@ -269,7 +269,7 @@ a.pillbtn:hover{background:var(--cobalt-ink)}
 <section class="wrap toc" id="contents" aria-label="Table of contents">
   <span class="eyebrow">Contents</span>
   <h2>Table of contents</h2>
-  <div class="toc-grid">
+  <div class="toc-grid" style="--cols:3">
     <div class="toc-col"><a class="sec" href="#communications"><span>I.</span> Strategic communications</a><ol>
       <li><a href="#case-01"><b>01</b>Donor Communications &amp; Funder Materials</a></li>
       <li><a href="#case-02"><b>02</b>AI Adoption: Change Without Losing Trust</a></li>
@@ -629,8 +629,6 @@ a.pillbtn:hover{background:var(--cobalt-ink)}
         </div>
     <div class="numbers"><div><b>$1,500</b><span>matching algorithm budget</span></div><div><b>$500</b><span>rewards budget</span></div><div><b>600</b><span>staff in scope</span></div><div><b>4</b><span>touchpoints</span></div></div>
   </article>
-
-  
 </section>
 </main>
 
